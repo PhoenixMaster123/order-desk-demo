@@ -1,8 +1,8 @@
-﻿# Order Desk browser demo
+# Order Desk browser demo
 
 [Open the demo](https://phoenixmaster123.github.io/order-desk-demo/).
 
-Choose the Order Desk scenario to play. The guide and in-game tour explain the workspace.
+Start with the three short desk exercises. They unlock the Order Desk scenario. The guide in the side menu explains how a scenario runs.
 
 This GitHub Pages build runs the same exercise and Python scenario engine in the browser. The service worker saves its SQLite database in this browser. You can download your run from the debrief. The published files contain the fictional exercise and its runtime.
 
